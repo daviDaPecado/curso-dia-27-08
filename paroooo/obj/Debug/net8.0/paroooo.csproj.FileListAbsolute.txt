@@ -1,0 +1,4 @@
+C:\Users\FIC\Desktop\C#\paroooo\obj\Debug\net8.0\paroooo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FIC\Desktop\C#\paroooo\obj\Debug\net8.0\paroooo.AssemblyInfoInputs.cache
+C:\Users\FIC\Desktop\C#\paroooo\obj\Debug\net8.0\paroooo.AssemblyInfo.cs
+C:\Users\FIC\Desktop\C#\paroooo\obj\Debug\net8.0\paroooo.csproj.CoreCompileInputs.cache

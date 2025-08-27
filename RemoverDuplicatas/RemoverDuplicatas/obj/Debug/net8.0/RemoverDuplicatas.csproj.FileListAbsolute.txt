@@ -1,0 +1,14 @@
+C:\Users\FIC\Desktop\C#\RemoverDuplicatas\RemoverDuplicatas\bin\Debug\net8.0\RemoverDuplicatas.exe
+C:\Users\FIC\Desktop\C#\RemoverDuplicatas\RemoverDuplicatas\bin\Debug\net8.0\RemoverDuplicatas.deps.json
+C:\Users\FIC\Desktop\C#\RemoverDuplicatas\RemoverDuplicatas\bin\Debug\net8.0\RemoverDuplicatas.runtimeconfig.json
+C:\Users\FIC\Desktop\C#\RemoverDuplicatas\RemoverDuplicatas\bin\Debug\net8.0\RemoverDuplicatas.dll
+C:\Users\FIC\Desktop\C#\RemoverDuplicatas\RemoverDuplicatas\bin\Debug\net8.0\RemoverDuplicatas.pdb
+C:\Users\FIC\Desktop\C#\RemoverDuplicatas\RemoverDuplicatas\obj\Debug\net8.0\RemoverDuplicatas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FIC\Desktop\C#\RemoverDuplicatas\RemoverDuplicatas\obj\Debug\net8.0\RemoverDuplicatas.AssemblyInfoInputs.cache
+C:\Users\FIC\Desktop\C#\RemoverDuplicatas\RemoverDuplicatas\obj\Debug\net8.0\RemoverDuplicatas.AssemblyInfo.cs
+C:\Users\FIC\Desktop\C#\RemoverDuplicatas\RemoverDuplicatas\obj\Debug\net8.0\RemoverDuplicatas.csproj.CoreCompileInputs.cache
+C:\Users\FIC\Desktop\C#\RemoverDuplicatas\RemoverDuplicatas\obj\Debug\net8.0\RemoverDuplicatas.dll
+C:\Users\FIC\Desktop\C#\RemoverDuplicatas\RemoverDuplicatas\obj\Debug\net8.0\refint\RemoverDuplicatas.dll
+C:\Users\FIC\Desktop\C#\RemoverDuplicatas\RemoverDuplicatas\obj\Debug\net8.0\RemoverDuplicatas.pdb
+C:\Users\FIC\Desktop\C#\RemoverDuplicatas\RemoverDuplicatas\obj\Debug\net8.0\RemoverDuplicatas.genruntimeconfig.cache
+C:\Users\FIC\Desktop\C#\RemoverDuplicatas\RemoverDuplicatas\obj\Debug\net8.0\ref\RemoverDuplicatas.dll

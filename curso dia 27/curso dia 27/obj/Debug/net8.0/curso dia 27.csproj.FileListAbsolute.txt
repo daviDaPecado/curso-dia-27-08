@@ -1,0 +1,4 @@
+C:\Users\FIC\Desktop\C#\curso dia 27\curso dia 27\obj\Debug\net8.0\curso dia 27.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FIC\Desktop\C#\curso dia 27\curso dia 27\obj\Debug\net8.0\curso dia 27.AssemblyInfoInputs.cache
+C:\Users\FIC\Desktop\C#\curso dia 27\curso dia 27\obj\Debug\net8.0\curso dia 27.AssemblyInfo.cs
+C:\Users\FIC\Desktop\C#\curso dia 27\curso dia 27\obj\Debug\net8.0\curso dia 27.csproj.CoreCompileInputs.cache
